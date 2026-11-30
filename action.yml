@@ -12,7 +12,7 @@
 #       path: app
 #
 # The workflow needs `permissions: security-events: write` for the SARIF upload.
-name: ChainGuard
+name: _ChainGuard_
 description: Fuse SBOM generators and vulnerability scanners, prioritise the findings, and gate the build
 author: ChainGuard contributors
 branding:
